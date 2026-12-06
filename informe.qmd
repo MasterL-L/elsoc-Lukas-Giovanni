@@ -100,3 +100,8 @@ Para repetir este informe en otro computador: abrir `TallerELSOC.Rproj`, ejecuta
 #| label: sesion
 sessionInfo()
 ```
+
+## 6. Repetido en otro computador
+
+Este informe fue repetido por Giovanni Linfati como colaborador, utilizando un sistema operativo Windows 11 y la versión de R  4.6.1. Se obtuvieron los mismos porcentajes que la página anteriormente publicada (En los hombres el 59,7% demuestra ninguna confianza frente a un 40,3% que tiene algo de confianza, mientras que en las muejeres el 64,6% no tiene ninguna confianza frente a un 35,4% que muestra al menos algo de confianza). 
+Para lograr la repetición el colaborador tuvo que clonar el repositorio en su github desktop y crear una rama. Luego abrio el archivo `TallerELSOC.Rproj`, se ejecutó `renv::restore()` y se presionó **Render** en `informe.qmd`. 
